@@ -30,7 +30,7 @@ UGX 18,000 / meal
 
 ### Party Meal for Ten
 
-UGX 250,000 / 10 guests
+UGX 350,000 / 10 guests
 
 - Prepared meal serving ten guests
 - Signature barbecue & rich curries
